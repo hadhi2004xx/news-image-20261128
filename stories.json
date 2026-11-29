@@ -1,0 +1,589 @@
+{
+ "date_utc": "2026-11-28",
+ "edition": "Saturday, 28 November 2026",
+ "excluded": [
+  {
+   "headline": "Bears stun Lions 39-35",
+   "reason": "Game ended 26 Nov 21:00 UTC; dated 26 Nov, not 28 Nov."
+  },
+  {
+   "headline": "UK train knifeman guilty",
+   "reason": "Dated 26 Nov."
+  },
+  {
+   "headline": "Guinea-Bissau delays elections to 2028",
+   "reason": "Reuters 26 Nov."
+  },
+  {
+   "headline": "US GDP 4.3% Q3",
+   "reason": "Dated 25 Nov."
+  },
+  {
+   "headline": "Cairo tanker fire, 31 killed",
+   "reason": "Dated 25 Nov."
+  },
+  {
+   "headline": "Spurs beat Lakers; Doncic shoved by fan",
+   "reason": "Verified 28 Nov (AJ 17:05 UTC) but cut for space at 38 stories; sport already 9 items."
+  },
+  {
+   "headline": "US regulators eye kratom as overdose deaths mount",
+   "reason": "Verified 28 Nov (Guardian 14:00 UTC) but cut for space at 38 stories."
+  },
+  {
+   "headline": "Duterte drug-war murder trial reopens",
+   "reason": "ABC 23:14 UTC 28 Nov verified, but headline is a preview of a trial, not a dated event; cut for space."
+  }
+ ],
+ "lead": "School blast in Afghanistan, wedding strike in Myanmar, and a record $13.1bn Black Friday",
+ "map_markers": [
+  {
+   "label": "Kunar",
+   "n": 1,
+   "x": 655,
+   "y": 34
+  },
+  {
+   "label": "Myanmar",
+   "n": 2,
+   "x": 728,
+   "y": 46
+  },
+  {
+   "label": "Taipei",
+   "n": 3,
+   "x": 795,
+   "y": 34
+  },
+  {
+   "label": "Madrid",
+   "n": 4,
+   "x": 470,
+   "y": 28
+  },
+  {
+   "label": "London",
+   "n": 5,
+   "x": 466,
+   "y": 14
+  },
+  {
+   "label": "Buenos Aires",
+   "n": 6,
+   "x": 278,
+   "y": 88
+  },
+  {
+   "label": "Lima",
+   "n": 7,
+   "x": 248,
+   "y": 72
+  },
+  {
+   "label": "Washington",
+   "n": 8,
+   "x": 170,
+   "y": 30
+  },
+  {
+   "label": "Melbourne",
+   "n": 9,
+   "x": 872,
+   "y": 92
+  },
+  {
+   "label": "Gaza",
+   "n": 10,
+   "x": 538,
+   "y": 40
+  },
+  {
+   "label": "Kyiv",
+   "n": 11,
+   "x": 566,
+   "y": 24
+  }
+ ],
+ "region_count": 11,
+ "regions": [
+  "Afghanistan",
+  "Myanmar",
+  "Taiwan",
+  "Spain",
+  "United Kingdom",
+  "Argentina",
+  "Peru",
+  "Ecuador",
+  "United States",
+  "Australia",
+  "Gaza",
+  "Ukraine",
+  "Russia",
+  "Israel",
+  "Costa Rica",
+  "Indonesia",
+  "Greece",
+  "Turkey"
+ ],
+ "stories": [
+  {
+   "detail": "Explosion at a school in Kunar province; officials say 10 students killed and more than 100 hurt.",
+   "headline": "School blast in Afghanistan kills 10, wounds 110",
+   "id": 1,
+   "kind": "hero",
+   "region": "Afghanistan",
+   "scene": "school",
+   "section": "War & Conflict",
+   "source": "The Guardian",
+   "time": "20:40",
+   "utc": "2026-11-28T20:40:00Z"
+  },
+  {
+   "detail": "Military airstrikes hit a wedding venue and a market; dozens reported killed in a series of air attacks.",
+   "headline": "Myanmar jets strike a wedding and a market; at least 30 killed",
+   "id": 2,
+   "kind": "hero",
+   "region": "Myanmar",
+   "scene": "village",
+   "section": "War & Conflict",
+   "source": "The Guardian",
+   "time": "21:40",
+   "utc": "2026-11-28T21:40:00Z"
+  },
+  {
+   "detail": "US shoppers spent $13.1bn online, up 11.1% on last year; AI traffic to retailers doubled.",
+   "headline": "Black Friday online sales hit a record $13.1bn",
+   "id": 3,
+   "kind": "hero",
+   "region": "United States",
+   "scene": "shopping",
+   "section": "Money & Tech",
+   "source": "Reuters",
+   "time": "14:09",
+   "utc": "2026-11-28T14:09:00Z"
+  },
+  {
+   "detail": "Defence ministry claims a near-record night; over 460 drones headed for Moscow, 123 downed near the capital. Figure is Moscow's own count.",
+   "headline": "Russia says it downed 1,246 drones overnight",
+   "id": 4,
+   "kind": "standard",
+   "region": "Russia",
+   "section": "War & Conflict",
+   "source": "Reuters",
+   "time": "07:00",
+   "time_note": "Statement reported Saturday morning; hour is the morning reporting window, not a precise minute.",
+   "utc": "2026-11-28T07:00:00Z"
+  },
+  {
+   "detail": "Both sides hit energy infrastructure; at least 10 people killed across Ukraine in the day's strikes.",
+   "headline": "Russia and Ukraine hit energy sites; 10 killed",
+   "id": 5,
+   "kind": "standard",
+   "region": "Ukraine",
+   "section": "War & Conflict",
+   "source": "Al Jazeera",
+   "time": "18:06",
+   "utc": "2026-11-28T18:06:00Z"
+  },
+  {
+   "detail": "Medecins Sans Frontieres says two of its staff were killed in an Israeli strike on a Gaza clinic.",
+   "headline": "Israeli strike kills two Gaza clinic staff",
+   "id": 6,
+   "kind": "standard",
+   "region": "Gaza",
+   "section": "War & Conflict",
+   "source": "BBC",
+   "time": "10:34",
+   "utc": "2026-11-28T10:34:00Z"
+  },
+  {
+   "detail": "Caretaker PM proposes a unity government and offers rival Gadi Eisenkot a turn as prime minister.",
+   "headline": "Netanyahu offers to share premiership",
+   "id": 7,
+   "kind": "standard",
+   "region": "Israel",
+   "section": "War & Conflict",
+   "source": "Al Jazeera",
+   "time": "18:48",
+   "utc": "2026-11-28T18:48:00Z"
+  },
+  {
+   "detail": "DPP takes three of six big cities including Taichung, its best result in a decade; KMT holds Taipei as Chiang Wan-an beats Puma Shen.",
+   "headline": "Taiwan votes: ruling party gains ground",
+   "id": 8,
+   "kind": "standard",
+   "region": "Taiwan",
+   "section": "Politics",
+   "source": "The Guardian",
+   "time": "17:39",
+   "utc": "2026-11-28T17:39:00Z"
+  },
+  {
+   "detail": "Jess Wilson's Coalition takes majority government in the Victorian election; Labor suffers a historic defeat.",
+   "headline": "Victoria: Coalition wins as Labor collapses",
+   "id": 9,
+   "kind": "standard",
+   "region": "Australia",
+   "section": "Politics",
+   "source": "The Guardian",
+   "time": "13:06",
+   "utc": "2026-11-28T13:06:00Z"
+  },
+  {
+   "detail": "Snap election could see the far right enter government for the first time since the Franco era.",
+   "headline": "Spain votes; far right may enter government",
+   "id": 10,
+   "kind": "standard",
+   "region": "Spain",
+   "section": "Politics",
+   "source": "The Guardian",
+   "time": "11:00",
+   "utc": "2026-11-28T11:00:00Z"
+  },
+  {
+   "detail": "Buenos Aires loses its bid to stop oil drilling off the Falkland Islands.",
+   "headline": "Argentina fails to block Falklands oil drilling",
+   "id": 11,
+   "kind": "standard",
+   "region": "Argentina",
+   "section": "Politics",
+   "source": "BBC",
+   "time": "18:01",
+   "utc": "2026-11-28T18:01:00Z"
+  },
+  {
+   "detail": "Francesca Albanese, UN rapporteur on the Palestinian territories, is refused entry to the country.",
+   "headline": "Costa Rica bars UN rapporteur on Palestine",
+   "id": 12,
+   "kind": "standard",
+   "region": "Costa Rica",
+   "section": "Politics",
+   "source": "The Guardian",
+   "time": "18:44",
+   "utc": "2026-11-28T18:44:00Z"
+  },
+  {
+   "detail": "US civil rights group challenges ICE subpoenas as an attack on free speech.",
+   "headline": "Civil rights group challenges ICE subpoenas",
+   "id": 13,
+   "kind": "standard",
+   "region": "United States",
+   "section": "Politics",
+   "source": "Al Jazeera",
+   "time": "18:27",
+   "utc": "2026-11-28T18:27:00Z"
+  },
+  {
+   "detail": "Cuts to the food-stamp programme are costing millions of children their benefits, the NYT reports.",
+   "headline": "SNAP cuts cost millions of children food aid",
+   "id": 14,
+   "kind": "standard",
+   "region": "United States",
+   "section": "Politics",
+   "source": "NYT",
+   "time": "10:02",
+   "utc": "2026-11-28T10:02:00Z"
+  },
+  {
+   "detail": "FIFA is considering scrapping the peace prize it awarded to Donald Trump.",
+   "headline": "FIFA may scrap the peace prize it gave to Trump",
+   "id": 15,
+   "kind": "standard",
+   "region": "United States",
+   "section": "Politics",
+   "source": "NYT",
+   "time": "05:01",
+   "utc": "2026-11-28T05:01:00Z"
+  },
+  {
+   "detail": "OpenAI counter-sues Apple, alleging theft of trade secrets.",
+   "headline": "OpenAI counter-sues Apple over trade secrets",
+   "id": 16,
+   "kind": "standard",
+   "region": "United States",
+   "section": "Money & Tech",
+   "source": "BBC",
+   "time": "11:35",
+   "utc": "2026-11-28T11:35:00Z"
+  },
+  {
+   "detail": "Google is ordered to cease building a Belgian datacentre over a lack of planning permission.",
+   "headline": "Google told to stop building Belgian datacentre",
+   "id": 17,
+   "kind": "standard",
+   "region": "Europe",
+   "section": "Money & Tech",
+   "source": "The Guardian",
+   "time": "17:09",
+   "utc": "2026-11-28T17:09:00Z"
+  },
+  {
+   "detail": "Department for Work and Pensions confirms a cyber-attack forced pension and benefits systems offline.",
+   "headline": "Cyber-attack downs UK pension systems",
+   "id": 18,
+   "kind": "standard",
+   "region": "United Kingdom",
+   "section": "Money & Tech",
+   "source": "The Guardian",
+   "time": "20:00",
+   "utc": "2026-11-28T20:00:00Z"
+  },
+  {
+   "detail": "Experts believe AI labs are sitting on 'bombshell' revelations that could cause global chaos.",
+   "headline": "AI labs hold ‘bombshell’ revelations",
+   "id": 19,
+   "kind": "standard",
+   "region": "United Kingdom",
+   "section": "Money & Tech",
+   "source": "The Guardian",
+   "time": "18:37",
+   "utc": "2026-11-28T18:37:00Z"
+  },
+  {
+   "detail": "Hundreds of thousands still without power a day after storms slammed the US over Thanksgiving.",
+   "headline": "Storms leave hundreds of thousands in the dark",
+   "id": 20,
+   "kind": "standard",
+   "region": "United States",
+   "section": "Money & Tech",
+   "source": "BBC",
+   "time": "01:55",
+   "utc": "2026-11-28T01:55:00Z"
+  },
+  {
+   "detail": "The Macy's Thanksgiving Day Parade returns for its 100th year after its historic postponement by storms.",
+   "headline": "Macy's parade returns for its 100th year",
+   "id": 21,
+   "kind": "standard",
+   "region": "United States",
+   "section": "Money & Tech",
+   "source": "BBC",
+   "time": "19:54",
+   "utc": "2026-11-28T19:54:00Z"
+  },
+  {
+   "detail": "Pochettino suffers a horror home debut as Brentford end an 89-year wait for a win at Old Trafford.",
+   "headline": "Brentford thrash Manchester United 4-0",
+   "id": 22,
+   "kind": "standard",
+   "region": "United Kingdom",
+   "section": "Sport",
+   "source": "Al Jazeera",
+   "time": "17:00",
+   "utc": "2026-11-28T17:00:00Z"
+  },
+  {
+   "detail": "Stoppage-time strike eliminates Lionel Messi's Inter Miami from the MLS playoffs.",
+   "headline": "Crew knock Messi’s Miami out of playoffs",
+   "id": 23,
+   "kind": "standard",
+   "region": "United States",
+   "section": "Sport",
+   "source": "The Guardian",
+   "time": "03:53",
+   "utc": "2026-11-28T03:53:00Z"
+  },
+  {
+   "detail": "New Zealand beat England at Twickenham in the autumn internationals.",
+   "headline": "All Blacks beat England in Twickenham rain",
+   "id": 24,
+   "kind": "standard",
+   "region": "United Kingdom",
+   "section": "Sport",
+   "source": "BBC",
+   "time": "18:36",
+   "utc": "2026-11-28T18:36:00Z"
+  },
+  {
+   "detail": "George Russell takes pole for the Qatar Grand Prix ahead of Kimi Antonelli, with Lando Norris third.",
+   "headline": "Russell beats champion Antonelli to Qatar pole",
+   "id": 25,
+   "kind": "standard",
+   "region": "Qatar",
+   "section": "Sport",
+   "source": "BBC",
+   "time": "19:17",
+   "utc": "2026-11-28T19:17:00Z"
+  },
+  {
+   "detail": "Mikaela Shiffrin finishes second on her return to Killington, two years after her crash there.",
+   "headline": "Shiffrin second on Killington return",
+   "id": 26,
+   "kind": "standard",
+   "region": "United States",
+   "section": "Sport",
+   "source": "The Guardian",
+   "time": "19:30",
+   "utc": "2026-11-28T19:30:00Z"
+  },
+  {
+   "detail": "North Melbourne secure a historic AFLW three-peat; two players announce retirement after the win.",
+   "headline": "North Melbourne win third straight AFLW title",
+   "id": 27,
+   "kind": "standard",
+   "region": "Australia",
+   "section": "Sport",
+   "source": "ABC Australia",
+   "time": "02:38",
+   "utc": "2026-11-28T02:38:00Z"
+  },
+  {
+   "detail": "Australia's Matildas win as Steph Catley marks her 150th international appearance.",
+   "headline": "Matildas salute in style for Catley's 150th",
+   "id": 28,
+   "kind": "standard",
+   "region": "Australia",
+   "section": "Sport",
+   "source": "ABC Australia",
+   "time": "07:25",
+   "utc": "2026-11-28T07:25:00Z"
+  },
+  {
+   "detail": "Carlos Alcaraz dominates Arthur Fery as Spain beat Great Britain to reach the Davis Cup final.",
+   "headline": "Alcaraz sends Spain into the Davis Cup final",
+   "id": 29,
+   "kind": "standard",
+   "region": "Spain",
+   "section": "Sport",
+   "source": "BBC",
+   "time": "14:51",
+   "utc": "2026-11-28T14:51:00Z"
+  },
+  {
+   "detail": "Jude Bellingham is sent off for diving as Real Madrid slip to a shock loss against Alaves.",
+   "headline": "Bellingham off as Real Madrid lose to Alaves",
+   "id": 30,
+   "kind": "standard",
+   "region": "Spain",
+   "section": "Sport",
+   "source": "The Guardian",
+   "time": "22:35",
+   "utc": "2026-11-28T22:35:00Z"
+  },
+  {
+   "detail": "Rivers overflow in Peru and Ecuador as a powerful El Nino drenches the region, forcing rescues and evacuations.",
+   "headline": "El Nino floods swamp Peru and Ecuador",
+   "id": 31,
+   "kind": "standard",
+   "region": "Peru",
+   "section": "World",
+   "source": "The Guardian",
+   "time": "21:47",
+   "utc": "2026-11-28T21:47:00Z"
+  },
+  {
+   "detail": "Eight people killed in a military helicopter crash in Peru.",
+   "headline": "Eight killed in Peru helicopter crash",
+   "id": 32,
+   "kind": "standard",
+   "region": "Peru",
+   "section": "World",
+   "source": "BBC",
+   "time": "04:19",
+   "utc": "2026-11-28T04:19:00Z"
+  },
+  {
+   "detail": "Two people die as hundreds of migrants reach Greek islands in 48 hours.",
+   "headline": "Two migrants die reaching Greek islands",
+   "id": 33,
+   "kind": "standard",
+   "region": "Greece",
+   "section": "World",
+   "source": "Al Jazeera",
+   "time": "21:34",
+   "utc": "2026-11-28T21:34:00Z"
+  },
+  {
+   "detail": "Miraculous rescue of a boy from a borehole in Indonesia.",
+   "headline": "Boy rescued from a borehole in Indonesia",
+   "id": 34,
+   "kind": "standard",
+   "region": "Indonesia",
+   "section": "World",
+   "source": "Al Jazeera",
+   "time": "23:53",
+   "utc": "2026-11-28T23:53:00Z"
+  },
+  {
+   "detail": "Ahmed al-Ahmed, the Bondi hero, receives Australia's highest civilian bravery honour.",
+   "headline": "Bondi hero wins top bravery honour",
+   "id": 35,
+   "kind": "standard",
+   "region": "Australia",
+   "section": "World",
+   "source": "The Guardian",
+   "time": "23:36",
+   "utc": "2026-11-28T23:36:00Z"
+  },
+  {
+   "detail": "Owner tells the BBC Turkish officials 'destroyed' a pro-opposition TV channel.",
+   "headline": "Turkey ‘destroyed’ opposition TV channel",
+   "id": 36,
+   "kind": "standard",
+   "region": "Turkey",
+   "section": "World",
+   "source": "BBC",
+   "time": "04:13",
+   "utc": "2026-11-28T04:13:00Z"
+  },
+  {
+   "detail": "Two American Airlines planes clip wings before takeoff at Reagan National airport.",
+   "headline": "Two planes clip wings at Reagan airport",
+   "id": 37,
+   "kind": "standard",
+   "region": "United States",
+   "section": "World",
+   "source": "BBC",
+   "time": "01:31",
+   "utc": "2026-11-28T01:31:00Z"
+  },
+  {
+   "detail": "A storm blows the tarp off the Kennedy Center, exposing where Trump's name was removed.",
+   "headline": "Storm exposes Trump’s name at Kennedy Center",
+   "id": 38,
+   "kind": "standard",
+   "region": "United States",
+   "section": "World",
+   "source": "NYT",
+   "time": "22:19",
+   "utc": "2026-11-28T22:19:00Z"
+  }
+ ],
+ "story_count": 38,
+ "timeline": [
+  {
+   "label": "Planes clip wings at Reagan airport",
+   "time": "01:31"
+  },
+  {
+   "label": "FIFA may scrap Trump's peace prize",
+   "time": "05:01"
+  },
+  {
+   "label": "Russia claims 1,246 drones downed",
+   "time": "07:00"
+  },
+  {
+   "label": "Gaza clinic strike kills two MSF staff",
+   "time": "10:34"
+  },
+  {
+   "label": "Victoria: Coalition wins majority",
+   "time": "13:06"
+  },
+  {
+   "label": "Brentford 4-0 Manchester United",
+   "time": "17:00"
+  },
+  {
+   "label": "Kunar school blast kills 10",
+   "time": "20:40"
+  },
+  {
+   "label": "Myanmar wedding strike kills 30+",
+   "time": "21:40"
+  }
+ ],
+ "verification": "RSS pubDates pulled directly from BBC, Al Jazeera, The Guardian, ABC Australia, CNA, NYT and ESPN on the first pull (2026-11-29T01:31Z); every timestamp converted to UTC. Reuters items (Black Friday $13.1bn, Russia 1,246 drones) verified from Reuters wire copy via search results with explicit 28 Nov datelines. Taiwan result cross-checked against Reuters wire copy. No tier-2 page-date-only items.",
+ "verified_at_utc": "2026-11-29T01:31:05Z"
+}
